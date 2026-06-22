@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David Constructor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">DAVID <span>Construcción</span></div>
+    <ul class="nav__links">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#redes" class="nav__redes-link">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" style="display:inline;vertical-align:middle;margin-right:5px;"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.4 12 20.4 12 20.4s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Redes
+      </a></li>
+      <li><a href="#contacto" class="nav__cta">Pedí un presupuesto</a></li>
+    </ul>
+    <button class="nav__burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg-text" aria-hidden="true">CONSTRUCCIÓN</div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Buenos Aires · Desde 2005</p>
+      <h1 class="hero__title">
+        Obras que<br/>
+        <span class="hero__accent">duran.</span>
+      </h1>
+      <p class="hero__sub">Viviendas, refacciones y locales comerciales.<br/>Materiales de primera. Plazos cumplidos.</p>
+      <div class="hero__actions">
+        <a href="#contacto" class="btn btn--primary">Consultá sin cargo</a>
+      </div>
+    </div>
+    <div class="hero__badge">
+      <span class="hero__badge-num">+200</span>
+      <span class="hero__badge-label">obras<br/>terminadas</span>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="servicios" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Lo que hacemos</p>
+        <h2 class="section-title">Servicios</h2>
+      </div>
+      <div class="servicios__grid">
+        <div class="servicio-card">
+          <div class="servicio-card__icon">🏠</div>
+          <h3>Construcción llave en mano</h3>
+          <p>Casas desde cero, desde planos propios o del cliente. Estructura, mampostería, terminaciones y entrega llave en mano.</p>
+        </div>
+        <div class="servicio-card">
+          <div class="servicio-card__icon">🔨</div>
+          <h3>Refacciones en general</h3>
+          <p>Remodelaciones integrales o parciales. Baños, cocinas, habitaciones y ampliaciones. Cualquier trabajo de reforma.</p>
+        </div>
+        <div class="servicio-card servicio-card--highlight">
+          <div class="servicio-card__icon">🏢</div>
+          <h3>Locales comerciales</h3>
+          <p>Construcción y acondicionamiento de locales, oficinas y depósitos con habilitación municipal incluida.</p>
+        </div>
+        <div class="servicio-card">
+          <div class="servicio-card__icon">🔧</div>
+          <h3>Plomería</h3>
+          <p>Instalaciones sanitarias, reparación de cañerías, conexiones de agua y gas. Trabajo garantizado.</p>
+        </div>
+        <div class="servicio-card">
+          <div class="servicio-card__icon">🎨</div>
+          <h3>Pintura</h3>
+          <p>Pintura interior y exterior. Látex, esmalte, impermeabilizantes y terminaciones decorativas de primera calidad.</p>
+        </div>
+        <div class="servicio-card">
+          <div class="servicio-card__icon">⚙️</div>
+          <h3>Herrería</h3>
+          <p>Rejas, portones, escaleras, barandas y estructuras metálicas a medida. Fabricación e instalación.</p>
+        </div>
+        <div class="servicio-card">
+          <div class="servicio-card__icon">🏊</div>
+          <h3>Obras exteriores</h3>
+          <p>Piletas, quinchos, garajes y trabajos de jardín. Completamos todo el entorno de tu propiedad.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section class="nosotros" id="nosotros">
+    <div class="container nosotros__inner">
+      <div class="nosotros__text">
+        <p class="section-eyebrow">Quién soy</p>
+        <h2 class="section-title">Maestro mayor<br/>de obras con<br/><span class="accent-yellow">20 años</span> de experiencia</h2>
+        <p>Me llamo David. Empecé como oficial de albañilería y hoy dirijo un equipo de 15 profesionales. Cada obra la trato como si fuera la mía: materiales sin recortes, plazos reales y comunicación directa con el cliente durante todo el proceso.</p>
+        <ul class="nosotros__lista">
+          <li>✔ Matrícula de Maestro Mayor de Obras</li>
+          <li>✔ Seguro de responsabilidad civil</li>
+          <li>✔ Presupuesto detallado sin cargo</li>
+          <li>✔ Certificado de avance mensual</li>
+        </ul>
+      </div>
+      <div class="nosotros__stats">
+        <div class="stat-box">
+          <span class="stat-box__num">20</span>
+          <span class="stat-box__label">años en actividad</span>
+        </div>
+        <div class="stat-box stat-box--accent">
+          <span class="stat-box__num">+200</span>
+          <span class="stat-box__label">obras terminadas</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-box__num">15</span>
+          <span class="stat-box__label">personas en el equipo</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-box__num">98%</span>
+          <span class="stat-box__label">clientes que vuelven</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="testimonios">
+    <div class="container">
+      <div class="section-header section-header--light">
+        <p class="section-eyebrow">Clientes</p>
+        <h2 class="section-title">Lo que dicen</h2>
+      </div>
+      <div class="testimonios__grid">
+        <div class="testimonio">
+          <p class="testimonio__texto">"David construyó nuestra casa en Palermo en 8 meses. Llegó antes del plazo acordado y el presupuesto no tuvo sorpresas. Lo recomiendo sin dudarlo."</p>
+          <div class="testimonio__autor">
+            <div class="testimonio__avatar">MG</div>
+            <div>
+              <strong>Marcela González</strong>
+              <span>Palermo, CABA</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonio testimonio--highlight">
+          <p class="testimonio__texto">"Refaccionamos nuestro local comercial con David. Trabajo impecable, limpio y con total respeto por los tiempos. El equipo muy profesional."</p>
+          <div class="testimonio__autor">
+            <div class="testimonio__avatar">RL</div>
+            <div>
+              <strong>Roberto López</strong>
+              <span>Caballito, CABA</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonio">
+          <p class="testimonio__texto">"Hicimos una ampliación con quincho. David estuvo presente todos los días. Muy conforme con el resultado, se nota la experiencia."</p>
+          <div class="testimonio__autor">
+            <div class="testimonio__avatar">SP</div>
+            <div>
+              <strong>Silvia Pereyra</strong>
+              <span>San Isidro, GBA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contacto" id="contacto">
+    <div class="container contacto__inner contacto__inner--solo">
+      <div class="contacto__texto">
+        <p class="section-eyebrow">Contacto</p>
+        <h2 class="section-title">¿Tenés una obra<br/>en mente?</h2>
+        <p>Contame qué necesitás y te armamos un presupuesto detallado sin cargo. Respondemos en menos de 24 horas.</p>
+        <div class="contacto__datos">
+          <a href="https://wa.me/5491137056256" class="contacto__dato contacto__dato--wa" target="_blank">
+            <span>📱</span> WhatsApp: +54 9 11 3705-6256
+          </a>
+          <a href="mailto:ipanaque554@gmail.com" class="contacto__dato">
+            <span>✉️</span> ipanaque554@gmail.com
+          </a>
+          <p class="contacto__dato">
+            <span>📍</span> Buenos Aires y GBA
+          </p>
+          <a href="https://www.youtube.com/@Saulito123-h9c" class="contacto__dato contacto__dato--yt" target="_blank">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.4 12 20.4 12 20.4s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+            YouTube: @Saulito123-h9c
+          </a>
+          <a href="https://www.tiktok.com/@Saulito048" class="contacto__dato contacto__dato--tt">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.6 3h-3.2v11.5a2.8 2.8 0 1 1-2.8-2.8c.2 0 .5 0 .7.1V8.5a6.4 6.4 0 1 0 5.3 6.3V8.6a8.7 8.7 0 0 0 5.1 1.6V7a5.5 5.5 0 0 1-5.1-4z"/></svg>
+            TikTok: @Saulito048
+          </a>
+          <a href="https://www.facebook.com/sauldavid.ipanaqueramirez.98" class="contacto__dato contacto__dato--fb" target="_blank">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.88v2.27h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+            Facebook: sauldavid.ipanaqueramirez.98
+          </a>
+          <!-- INSTAGRAM: reemplazá USUARIO por tu usuario real de Instagram -->
+          <a href="https://www.instagram.com/saudavidipanaque" class="contacto__dato contacto__dato--ig" target="_blank">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.5 6a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/></svg>
+            Instagram: @saudavidipanaque
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REDES SOCIALES -->
+  <section class="redes" id="redes">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Seguinos</p>
+        <h2 class="section-title">Redes sociales</h2>
+      </div>
+      <div class="redes__grid redes__grid--4">
+        <a href="https://www.youtube.com/@Saulito123-h9c" class="red-card red-card--yt" target="_blank" rel="noopener">
+          <div class="red-card__icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.4 12 20.4 12 20.4s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+          </div>
+          <div class="red-card__info">
+            <span class="red-card__plataforma">YouTube</span>
+            <span class="red-card__handle">@Saulito123-h9c</span>
+            <span class="red-card__cta">Ver canal →</span>
+          </div>
+        </a>
+        <a href="https://www.tiktok.com/@Saulito048" class="red-card red-card--tt" rel="noopener">
+          <div class="red-card__icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.6 3h-3.2v11.5a2.8 2.8 0 1 1-2.8-2.8c.2 0 .5 0 .7.1V8.5a6.4 6.4 0 1 0 5.3 6.3V8.6a8.7 8.7 0 0 0 5.1 1.6V7a5.5 5.5 0 0 1-5.1-4z"/></svg>
+          </div>
+          <div class="red-card__info">
+            <span class="red-card__plataforma">TikTok</span>
+            <span class="red-card__handle">@Saulito048</span>
+            <span class="red-card__cta">Ver perfil →</span>
+          </div>
+        </a>
+        <a href="https://www.facebook.com/sauldavid.ipanaqueramirez.98" class="red-card red-card--fb" target="_blank" rel="noopener">
+          <div class="red-card__icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.88v2.27h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+          </div>
+          <div class="red-card__info">
+            <span class="red-card__plataforma">Facebook</span>
+            <span class="red-card__handle">David Constructor</span>
+            <span class="red-card__cta">Ver perfil →</span>
+          </div>
+        </a>
+        <!-- INSTAGRAM: reemplazá USUARIO por tu usuario real de Instagram -->
+        <a href="https://www.instagram.com/saudavidipanaque" class="red-card red-card--ig" target="_blank" rel="noopener">
+          <div class="red-card__icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.5 6a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/></svg>
+          </div>
+          <div class="red-card__info">
+            <span class="red-card__plataforma">Instagram</span>
+            <span class="red-card__handle">@saudavidipanaque</span>
+            <span class="red-card__cta">Ver perfil →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__logo">DAVID <span>Construcción</span></p>
+      <p class="footer__copy">© 2026 David Construcción · Maestro Mayor de Obras · Buenos Aires</p>
+      <div class="footer__socials">
+        <a href="https://www.youtube.com/@Saulito123-h9c" class="footer__social footer__social--yt" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.4 12 20.4 12 20.4s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@Saulito048" class="footer__social footer__social--tt" rel="noopener" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 3h-3.2v11.5a2.8 2.8 0 1 1-2.8-2.8c.2 0 .5 0 .7.1V8.5a6.4 6.4 0 1 0 5.3 6.3V8.6a8.7 8.7 0 0 0 5.1 1.6V7a5.5 5.5 0 0 1-5.1-4z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/sauldavid.ipanaqueramirez.98" class="footer__social footer__social--fb" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.88v2.27h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+        </a>
+        <!-- INSTAGRAM: reemplazá USUARIO por tu usuario real de Instagram -->
+        <a href="https://www.instagram.com/USUARIO" class="footer__social footer__social--ig" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.5 6a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/></svg>
+        </a>
+      </div>
+      <a href="https://wa.me/5491137056256" class="footer__wa" target="_blank">WhatsApp →</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
